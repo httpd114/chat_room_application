@@ -1,0 +1,13 @@
+# 仓库只保留 src 目录下的源码与配置文档
+/*
+!.gitignore
+!src/
+
+# src 中排除非代码内容
+src/certs/
+src/__pycache__/
+src/*.db
+src/*.db-shm
+src/*.db-wal
+src/.vivid_server_*.lock
+src/.git/
